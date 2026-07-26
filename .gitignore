@@ -1,0 +1,81 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# Environment Variables
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Python Packaging
+build/
+dist/
+*.egg-info/
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Type Checkers
+.mypy_cache/
+.pyre/
+
+# Ruff
+.ruff_cache/
+
+# Cache
+.cache/
+
+# Temporary Files
+*.tmp
+*.temp
+
+# SQLite
+*.db
+*.sqlite3
+
+# ChromaDB
+chroma/
+chroma_db/
+
+# FAISS
+*.faiss
+*.pkl
+
+# Model Files
+models/
+checkpoints/
+
+# Misc
+*.bak
+*.swp
